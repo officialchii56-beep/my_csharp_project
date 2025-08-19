@@ -1,0 +1,14 @@
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\bin\Debug\net9.0\my_csharp_Project.exe
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\bin\Debug\net9.0\my_csharp_Project.deps.json
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\bin\Debug\net9.0\my_csharp_Project.runtimeconfig.json
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\bin\Debug\net9.0\my_csharp_Project.dll
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\bin\Debug\net9.0\my_csharp_Project.pdb
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\my_csharp_Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\my_csharp_Project.AssemblyInfoInputs.cache
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\my_csharp_Project.AssemblyInfo.cs
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\my_csharp_Project.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\my_csharp_Project.dll
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\refint\my_csharp_Project.dll
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\my_csharp_Project.pdb
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\my_csharp_Project.genruntimeconfig.cache
+C:\Users\USER\Documents\my_csharp_projects\my_csharp_Project\my_csharp_Project\obj\Debug\net9.0\ref\my_csharp_Project.dll
